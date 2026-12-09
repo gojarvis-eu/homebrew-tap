@@ -1,8 +1,8 @@
 class Jarvis < Formula
   desc "Command-line client for Jarvis: from a Jira ticket to a pull request"
   homepage "https://gojarvis.eu"
-  url "https://github.com/gojarvis-eu/homebrew-tap/releases/download/v0.15.0/jarvis-0.15.0.tar.gz"
-  sha256 "c42d8484e5f6145ed86798f2dfb18d2c2bcf0dbbfac0f7da72f33e67a9c9f735"
+  url "https://github.com/gojarvis-eu/homebrew-tap/releases/download/v0.18.0/jarvis-0.18.0.tar.gz"
+  sha256 "efd61fb0616b8a79b770ad16dafbcd3abea40367a2243b9892e043dd84931c15"
   license "MIT"
 
   depends_on "node" # the command needs Node 22 or later and nothing else
@@ -14,6 +14,13 @@ class Jarvis < Formula
     (bin/"jarvis").write_env_script libexec/"jarvis.mjs",
       PATH:                "#{formula_opt_bin("node")}:$PATH",
       JARVIS_INSTALLED_BY: "homebrew"
+  end
+
+  def caveats
+    <<~EOS
+      To create your company, or sign in to it, and set it up:
+        jarvis start
+    EOS
   end
 
   test do
