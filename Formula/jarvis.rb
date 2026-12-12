@@ -1,8 +1,8 @@
 class Jarvis < Formula
   desc "Command-line client for Jarvis: from a Jira ticket to a pull request"
   homepage "https://gojarvis.eu"
-  url "https://github.com/gojarvis-eu/homebrew-tap/releases/download/v0.19.0/jarvis-0.19.0.tar.gz"
-  sha256 "4c1896c502e24a9ad54fb05f880665549937825aca1b6dc913e5a9acfd2ed718"
+  url "https://github.com/gojarvis-eu/homebrew-tap/releases/download/v0.36.0/jarvis-0.36.0.tar.gz"
+  sha256 "162c7e4afd376590cdf6e806afa0c12830f245d007a31404368576eac1d5ad99"
   license "MIT"
 
   depends_on "node" # the command needs Node 22 or later and nothing else
